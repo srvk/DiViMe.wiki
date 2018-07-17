@@ -16,7 +16,7 @@ git clone http://github.com/DiViMe
 ```
   * Download test audio
 ```
-wget http://speechkitchen.org/cough.wav data/
+wget http://speechkitchen.org/cough.wav -P data
 ```
   * Run the Diarization with Noisemes script
 ```
