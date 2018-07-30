@@ -18,6 +18,10 @@ git clone http://github.com/DiViMe
 ```
 wget http://speechkitchen.org/cough.wav -P data
 ```
+  * Provision the VM (takes a long time, lots of output)
+```
+vagrant up
+```
   * Run the Diarization with Noisemes script
 ```
 vagrant ssh -c "OpenSAT/runClasses.sh /vagrant/data"
