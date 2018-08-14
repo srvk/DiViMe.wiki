@@ -24,7 +24,7 @@ vagrant up
 ```
   * Run the Diarization with Noisemes script
 ```
-vagrant ssh -c "OpenSAT/runClasses.sh /vagrant/data"
+vagrant ssh -c 'OpenSAT/runClasses.sh /vagrant/data'
 ```
 
 ```
