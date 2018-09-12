@@ -1,17 +1,16 @@
-Welcome to the DiarizationVM wiki!
+# Welcome to the DiarizationVM wiki!
 
-At the moment this is a TODO list for things we want to add to the VM:
+## Here is a list of repositories that go into the DiViMe VM (or Container)
 
- * Wrappers for the newest tools, such that they run in the same way as others
-    - accept WAV input
-    - produce RTTM output
-    - use standard locations / temp folders
-    - tools: ToComboSAD, Yunitator, ??
- * Instructions for using Docker as virtualization provider for Vagrant, instead of VirtualBox
-    - make sure /var filesystem has space for the layered filesystem Docker insists on using (or work around it!)
-    - test on Ubuntu host (er1k) ask for help testing on Windows, OSX hosts
- * Provide tools to
-    - break audio into 5 minute chunks
-    - (call another tool that does WAV->RTTM processing)
-    - concatenate 5 minute RTTMs into one big one
-    - do same for WAV->SEG tools?
+Lower level tools: (also on GitHub/srvk) tools, OpenSAT, Yunitator, ib_diarization_toolkit (known as DiarTK), To-Combo-SAD, coconut, dscore, lena-clean
+
+Here's how they're installed by Vagrantfile:
+```
+git clone http://github.com/srvk/OpenSAT
+git clone http://github.com/srvk/ib_diarization_toolkit
+#git clone http://github.com/srvk/ldc_sad_hmm
+git clone http://github.com/srvk/dscore
+git clone https://github.com/rajatkuls/lena-clean
+git clone https://github.com/srvk/Yunitator
+git clone https://github.com/srvk/To-Combo-SAD
+```
