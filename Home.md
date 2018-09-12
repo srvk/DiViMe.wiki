@@ -1,5 +1,10 @@
 # Welcome to the DiarizationVM wiki!
 
+## Useful Links
+ * [(Mark) VanDam public corpora on HomeBank.org](https://homebank.talkbank.org/browser/index.php?url=Public/)
+ * [LENA](https://www.lena.org/about/)
+ * [CITI Human Subjects Research training](https://www.cmu.edu/research-compliance/human-subjects-research/training.html)
+
 ## Here is a list of repositories that go into the DiViMe VM (or Container)
 
 Lower level tools: (also on GitHub/srvk) tools, OpenSAT, Yunitator, ib_diarization_toolkit (known as DiarTK), To-Combo-SAD, coconut, dscore, lena-clean
