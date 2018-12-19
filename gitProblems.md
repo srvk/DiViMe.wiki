@@ -38,7 +38,7 @@ Am I done? No. Now more trickery is required, right... I need to push. Is that t
 So now I have a head branch that reflects major_reorganization... swell. But it does not have any of the changes that went into yunified - the one that is release 1.1. So next step is to try and (I guess) merge those changes into master?
 ```
 git merge yunified
-```
+
 merge: yunified - not something we can merge
 
 Did you mean this:
