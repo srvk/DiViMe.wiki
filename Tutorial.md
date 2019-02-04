@@ -16,7 +16,7 @@ git clone http://github.com/DiViMe
 ```
   * Download test audio
 ```
-wget http://speechkitchen.org/cough.wav -P data
+wget http://speech-kitchen.org/cough.wav -P data
 ```
   * Provision the VM (takes a long time, lots of output)
 ```
